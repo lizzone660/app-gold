@@ -1,0 +1,2 @@
+-keep class com.goldintelligence.pro.** { *; }
+-dontwarn okhttp3.**

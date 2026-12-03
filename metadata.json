@@ -1,0 +1,6 @@
+{
+  "name": "GOLD INTELLIGENCE PRO",
+  "description": "Institutional-Style XAUUSD Trading Intelligence & Scalping Platform — Understand Gold. Read the Market. Trade with Evidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
